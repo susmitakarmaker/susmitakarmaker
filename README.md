@@ -64,15 +64,6 @@ Hello! I'm Susmita Karmaker, a Computer Science and Engineering student at Rangp
   <img src="https://gitshine.com/card/susmitakarmaker?theme=dracula" alt="GitHub Statistics" height="180" />
   <img src="https://gitshine.com/card/susmitakarmaker?layout=languages&theme=dracula" alt="Top Languages" height="180" />
 </p>
-
----
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/8b5cf6/susmitakarmaker" alt="GitHub Contribution Graph" width="100%" />
-</p>
-
 ---
 
 ## 👀 Profile Visitors
