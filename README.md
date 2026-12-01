@@ -1,19 +1,18 @@
+<!-- BANNER -->
 <p align="center">
   <img src="./github-banner.png"
        width="100%"
        alt="Susmita Karmaker Banner"/>
 </p>
-
-
 <p align="center">
   Exploring Technology, Building Projects and Learning Every Day 🚀
 </p>
 
 ---
-
+<!-- ABOUT ME -->
 ## 👩‍💻 About Me
 
-Hello! I'm Susmita Karmaker, a Computer Science and Engineering student at Rangpur Engineering College, Bangladesh.
+Hello! I'm Susmita Karmaker, a Computer Science and Engineering student at Rangpur Engineering College, affiliated with the University of Rajshahi, Bangladesh.
 
 - 🎓 Currently pursuing my B.Sc. in Computer Science and Engineering.
 - 💻 Interested in Software Development and Problem Solving.
