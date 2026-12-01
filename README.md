@@ -1,9 +1,9 @@
+<p align="center">
+  <img src="./github-banner.png"
+       width="100%"
+       alt="Susmita Karmaker Banner"/>
+</p>
 
-<h1 align="center">Hi 👋, I'm Susmita Karmaker</h1>
-
-<h3 align="center">
-  CSE Student | Aspiring Software Engineer | AI & Robotics Enthusiast
-</h3>
 
 <p align="center">
   Exploring Technology, Building Projects and Learning Every Day 🚀
